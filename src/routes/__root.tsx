@@ -121,7 +121,7 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
       <a
-        href="https://chat.whatsapp.com/JQf9fZejJHP32ShYHfKRtv"
+        href="https://wa.me/919442100056"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Join our WhatsApp group"

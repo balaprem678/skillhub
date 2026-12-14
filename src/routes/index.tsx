@@ -10,6 +10,8 @@ import { SiteFooter } from "@/components/site-footer";
 import { HeroSlider } from "@/components/hero-slider";
 import { courses, site } from "@/data/site";
 import { submitEnquiryFn } from "@/lib/api";
+import Snowfall from "@/Celebrations/Christmas/Snowfall";
+import Christmas from "@/Celebrations/Christmas/christmas";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -96,8 +98,14 @@ function Index() {
 
   return (
     <div className="min-h-screen bg-background">
+
+      
+      <Christmas />
       <SiteHeader />
       <HeroSlider />
+
+
+      <Snowfall />
 
       {/* HIGHLIGHT STATS */}
       <section className="mx-auto -mt-10 max-w-7xl px-4 sm:px-6 lg:px-8">
